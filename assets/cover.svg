@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Industry OS</title>
+  <desc id="desc">A stack of research pages with a rust-colored index tab and evidence marks in dark green.</desc>
+  <rect width="1200" height="360" fill="#efece2"/>
+  <path d="M38 30h1124M38 329h1124" stroke="#b7b6a5"/>
+  <path d="M64 87h63" stroke="#aa4a30" stroke-width="6"/>
+  <text x="59" y="217" fill="#172f2a" font-family="Georgia,'Times New Roman',serif" font-size="98" letter-spacing="-5">Industry OS</text>
+  <g fill="none" stroke="#b3b4a2">
+    <path d="M713 267l249 43 120-163-249-43z" fill="#d4d3c5"/>
+    <path d="M707 253l249 43 120-163-249-43z" fill="#e0dfd1"/>
+    <path d="M703 240l249 43 120-163-249-43z" fill="#fbf8ee"/>
+  </g>
+  <g transform="matrix(1,.17,-.57,.78,825,85)">
+    <path d="M10 12h126v10H10z" fill="#173b32"/>
+    <path d="M10 29h88M10 42h172" stroke="#a7ad99" stroke-width="3"/>
+    <path d="M10 58h209v93H10z" fill="#e6e7da"/>
+    <path d="M22 86h183m-183 24h183m-183 25h183" stroke="#c4c9b8"/>
+    <path d="m24 128 41-13 33 5 41-27 34 5 31-21" stroke="#3d6755" stroke-width="5" fill="none"/>
+    <g fill="#a34c34"><circle cx="98" cy="120" r="5"/><circle cx="204" cy="77" r="5"/></g>
+    <path d="M12 166h83m11 0h57" stroke="#888e7f" stroke-width="4"/>
+    <path d="M193-9h28v45l-14-8-14 8z" fill="#a54a31"/>
+  </g>
+</svg>

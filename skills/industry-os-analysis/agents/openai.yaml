@@ -1,0 +1,4 @@
+interface:
+  display_name: "Industry OS Analysis"
+  short_description: "Chinese industry reports with Markdown and PDF."
+  default_prompt: "Use $industry-os-analysis to analyze an industry, sector, company/product, or source material and generate Markdown and PDF reports."
